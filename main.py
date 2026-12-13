@@ -3,8 +3,9 @@ from pathlib import Path
 
 ENTRY = (
     "The first 399 lines are load-bearing: feature flags, three "
-    "environments, a YAML schema, and a comment begging nobody to touch "
-    "line 212. Line 400 prints 'Hello, World!' — the rest is insurance."
+    "environments, a YAML schema, and a comment begging the next person "
+    "not to touch line 212. Line 400 prints 'Hello, World!' — the rest "
+    "is insurance."
 )
 
 
